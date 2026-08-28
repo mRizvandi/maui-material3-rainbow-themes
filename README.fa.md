@@ -2,6 +2,8 @@
 
 # 🌈 مهارت تم‌های رنگین‌کمانی Material 3 برای MAUI
 
+[![skills.sh](https://skills.sh/b/mRizvandi/maui-material3-rainbow-themes-skill)](https://skills.sh/mrizvandi/maui-material3-rainbow-themes-skill/maui-material3-rainbow-themes-skill)
+
 یک Skill قابل‌استفاده مجدد برای Codex و سایر ایجنت‌های هوش مصنوعی است که یک سیستم رنگ کامل و Theme-Aware را در پروژه‌های .NET MAUI ایجاد می‌کند.
 
 این Skill شامل هفت خانواده رنگ ازپیش‌طراحی‌شده مبتنی بر Material Design 3 است. هر خانواده پالت‌های مستقل روشن و تاریک دارد و ایجنت را برای ایجاد Semantic Resourceها، تغییر Theme در زمان اجرا، ذخیره تنظیمات کاربر، بررسی کنتراست، استایل کنترل‌ها و صفحه پیش‌نمایش Theme راهنمایی می‌کند.
@@ -73,7 +75,19 @@ maui-material3-rainbow-themes-skill/
 
 ## 📦 نصب
 
-ابتدا Repository را Clone کنید:
+### نصب از طریق skills.sh
+
+این Skill در [skills.sh](https://skills.sh/mrizvandi/maui-material3-rainbow-themes-skill/maui-material3-rainbow-themes-skill) منتشر شده است و می‌توانید آن را با CLI رسمی Skills برای ایجنت‌های پشتیبانی‌شده نصب کنید:
+
+```bash
+npx skills add https://github.com/mRizvandi/maui-material3-rainbow-themes-skill --skill maui-material3-rainbow-themes-skill
+```
+
+این فرمان آخرین نسخه Skill را از GitHub دریافت می‌کند و امکان انتخاب محیط‌های ایجنت مقصد را برای نصب در اختیار شما قرار می‌دهد.
+
+### نصب دستی
+
+به‌عنوان روش جایگزین، Repository را Clone کنید:
 
 ```bash
 git clone https://github.com/mRizvandi/maui-material3-rainbow-themes-skill.git

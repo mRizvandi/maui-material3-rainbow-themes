@@ -1,5 +1,7 @@
 # 🌈 MAUI Material 3 Rainbow Themes Skill
 
+[![skills.sh](https://skills.sh/b/mRizvandi/maui-material3-rainbow-themes-skill)](https://skills.sh/mrizvandi/maui-material3-rainbow-themes-skill/maui-material3-rainbow-themes-skill)
+
 A reusable Codex/AI-agent skill for building a complete, theme-aware color system in .NET MAUI applications.
 
 The skill provides seven predefined Material Design 3 color families—each with Light and Dark palettes—and guides agents through semantic resources, runtime switching, persistence, accessible contrast, shared component styles, and a theme preview page.
@@ -71,7 +73,19 @@ maui-material3-rainbow-themes-skill/
 
 ## 📦 Installation
 
-Clone the repository:
+### Install from skills.sh
+
+The skill is published on [skills.sh](https://skills.sh/mrizvandi/maui-material3-rainbow-themes-skill/maui-material3-rainbow-themes-skill) and can be installed for a supported AI agent with the official Skills CLI:
+
+```bash
+npx skills add https://github.com/mRizvandi/maui-material3-rainbow-themes-skill --skill maui-material3-rainbow-themes-skill
+```
+
+The CLI downloads the current version from GitHub and lets you select the agent environments in which the skill should be installed.
+
+### Manual installation
+
+Alternatively, clone the repository:
 
 ```bash
 git clone https://github.com/mRizvandi/maui-material3-rainbow-themes-skill.git
@@ -153,4 +167,3 @@ Add the license you want to use for this repository. If you choose MIT, include 
 **Mehdi Rizvandi**
 
 - GitHub: [@mRizvandi](https://github.com/mRizvandi)
-
