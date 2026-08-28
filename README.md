@@ -1,6 +1,6 @@
 # 🌈 MAUI Material 3 Rainbow Themes Skill
 
-[![skills.sh](https://skills.sh/b/mRizvandi/maui-material3-rainbow-themes-skill)](https://skills.sh/mrizvandi/maui-material3-rainbow-themes-skill/maui-material3-rainbow-themes-skill)
+[![skills.sh](https://skills.sh/b/mRizvandi/maui-material3-rainbow-themes)](https://skills.sh/mrizvandi/maui-material3-rainbow-themes/maui-material3-rainbow-themes-skill)
 
 A reusable Codex/AI-agent skill for building a complete, theme-aware color system in .NET MAUI applications.
 
@@ -57,7 +57,7 @@ The exact predefined values are bundled in the skill and must not be approximate
 ## 📀 Source Map
 
 ```text
-maui-material3-rainbow-themes-skill/
+maui-material3-rainbow-themes/
 ├── SKILL.md
 ├── README.md
 ├── README.fa.md
@@ -75,10 +75,10 @@ maui-material3-rainbow-themes-skill/
 
 ### Install from skills.sh
 
-The skill is published on [skills.sh](https://skills.sh/mrizvandi/maui-material3-rainbow-themes-skill/maui-material3-rainbow-themes-skill) and can be installed for a supported AI agent with the official Skills CLI:
+The skill is published on [skills.sh](https://skills.sh/mrizvandi/maui-material3-rainbow-themes/maui-material3-rainbow-themes-skill) and can be installed for a supported AI agent with the official Skills CLI:
 
 ```bash
-npx skills add https://github.com/mRizvandi/maui-material3-rainbow-themes-skill --skill maui-material3-rainbow-themes-skill
+npx skills add https://github.com/mRizvandi/maui-material3-rainbow-themes --skill maui-material3-rainbow-themes-skill
 ```
 
 The CLI downloads the current version from GitHub and lets you select the agent environments in which the skill should be installed.
@@ -88,7 +88,7 @@ The CLI downloads the current version from GitHub and lets you select the agent 
 Alternatively, clone the repository:
 
 ```bash
-git clone https://github.com/mRizvandi/maui-material3-rainbow-themes-skill.git
+git clone https://github.com/mRizvandi/maui-material3-rainbow-themes.git
 ```
 
 Copy the skill directory into the skills folder supported by your agent.
@@ -167,3 +167,4 @@ Add the license you want to use for this repository. If you choose MIT, include 
 **Mehdi Rizvandi**
 
 - GitHub: [@mRizvandi](https://github.com/mRizvandi)
+
