@@ -2,7 +2,7 @@
 
 # 🌈 مهارت تم‌های رنگین‌کمانی Material 3 برای MAUI
 
-[![skills.sh](https://skills.sh/b/mRizvandi/maui-material3-rainbow-themes-skill)](https://skills.sh/mrizvandi/maui-material3-rainbow-themes-skill/maui-material3-rainbow-themes-skill)
+[![skills.sh](https://skills.sh/b/mRizvandi/maui-material3-rainbow-themes)](https://skills.sh/mrizvandi/maui-material3-rainbow-themes/maui-material3-rainbow-themes-skill)
 
 یک Skill قابل‌استفاده مجدد برای Codex و سایر ایجنت‌های هوش مصنوعی است که یک سیستم رنگ کامل و Theme-Aware را در پروژه‌های .NET MAUI ایجاد می‌کند.
 
@@ -59,7 +59,7 @@ ErrorContainer / OnErrorContainer
 ## 📀 ساختار فایل‌ها
 
 ```text
-maui-material3-rainbow-themes-skill/
+maui-material3-rainbow-themes/
 ├── SKILL.md
 ├── README.md
 ├── README.fa.md
@@ -77,10 +77,10 @@ maui-material3-rainbow-themes-skill/
 
 ### نصب از طریق skills.sh
 
-این Skill در [skills.sh](https://skills.sh/mrizvandi/maui-material3-rainbow-themes-skill/maui-material3-rainbow-themes-skill) منتشر شده است و می‌توانید آن را با CLI رسمی Skills برای ایجنت‌های پشتیبانی‌شده نصب کنید:
+این Skill در [skills.sh](https://skills.sh/mrizvandi/maui-material3-rainbow-themes/maui-material3-rainbow-themes-skill) منتشر شده است و می‌توانید آن را با CLI رسمی Skills برای ایجنت‌های پشتیبانی‌شده نصب کنید:
 
 ```bash
-npx skills add https://github.com/mRizvandi/maui-material3-rainbow-themes-skill --skill maui-material3-rainbow-themes-skill
+npx skills add https://github.com/mRizvandi/maui-material3-rainbow-themes --skill maui-material3-rainbow-themes-skill
 ```
 
 این فرمان آخرین نسخه Skill را از GitHub دریافت می‌کند و امکان انتخاب محیط‌های ایجنت مقصد را برای نصب در اختیار شما قرار می‌دهد.
@@ -90,7 +90,7 @@ npx skills add https://github.com/mRizvandi/maui-material3-rainbow-themes-skill 
 به‌عنوان روش جایگزین، Repository را Clone کنید:
 
 ```bash
-git clone https://github.com/mRizvandi/maui-material3-rainbow-themes-skill.git
+git clone https://github.com/mRizvandi/maui-material3-rainbow-themes.git
 ```
 
 سپس پوشه Skill را در مسیر Skillهای ایجنت موردنظر کپی کنید.
@@ -171,3 +171,4 @@ Skill باید معماری پروژه مقصد را حفظ کند و مجوز �
 - GitHub: [@mRizvandi](https://github.com/mRizvandi)
 
 </div>
+
