@@ -1,0 +1,7 @@
+interface:
+  display_name: "MAUI Material 3 Rainbow Themes"
+  short_description: "Seven semantic MAUI themes in Light and Dark"
+  default_prompt: "Use $maui-material3-rainbow-themes-skill to implement the complete rainbow theme system in this .NET MAUI project."
+policy:
+  allow_implicit_invocation: true
+
